@@ -1,0 +1,23 @@
+Running the suite 20 times, logging to results/repeat_runs.log
+run  1/20  passed=337 failed=0  hash=1cbd5e0b248fafb9447dae5d53aeb1b7  identical  | ============================ 337 passed in 40.76s =============================
+run  2/20  passed=337 failed=0  hash=1cbd5e0b248fafb9447dae5d53aeb1b7  identical  | ======================= 337 passed in 63.27s (0:01:03) ========================
+run  3/20  passed=337 failed=0  hash=1cbd5e0b248fafb9447dae5d53aeb1b7  identical  | ============================ 337 passed in 57.97s =============================
+run  4/20  passed=337 failed=0  hash=1cbd5e0b248fafb9447dae5d53aeb1b7  identical  | ============================ 337 passed in 55.31s =============================
+run  5/20  passed=337 failed=0  hash=1cbd5e0b248fafb9447dae5d53aeb1b7  identical  | ============================ 337 passed in 53.83s =============================
+run  6/20  passed=337 failed=0  hash=1cbd5e0b248fafb9447dae5d53aeb1b7  identical  | ============================ 337 passed in 53.14s =============================
+run  7/20  passed=337 failed=0  hash=1cbd5e0b248fafb9447dae5d53aeb1b7  identical  | ============================ 337 passed in 40.96s =============================
+run  8/20  passed=337 failed=0  hash=1cbd5e0b248fafb9447dae5d53aeb1b7  identical  | ============================ 337 passed in 45.27s =============================
+run  9/20  passed=337 failed=0  hash=1cbd5e0b248fafb9447dae5d53aeb1b7  identical  | ============================ 337 passed in 41.15s =============================
+run 10/20  passed=337 failed=0  hash=1cbd5e0b248fafb9447dae5d53aeb1b7  identical  | ============================ 337 passed in 44.47s =============================
+run 11/20  passed=337 failed=0  hash=1cbd5e0b248fafb9447dae5d53aeb1b7  identical  | ============================ 337 passed in 42.98s =============================
+run 12/20  passed=337 failed=0  hash=1cbd5e0b248fafb9447dae5d53aeb1b7  identical  | ============================ 337 passed in 48.78s =============================
+run 13/20  passed=337 failed=0  hash=1cbd5e0b248fafb9447dae5d53aeb1b7  identical  | ============================ 337 passed in 48.30s =============================
+run 14/20  passed=337 failed=0  hash=1cbd5e0b248fafb9447dae5d53aeb1b7  identical  | ============================ 337 passed in 50.43s =============================
+run 15/20  passed=337 failed=0  hash=1cbd5e0b248fafb9447dae5d53aeb1b7  identical  | ============================ 337 passed in 47.88s =============================
+run 16/20  passed=337 failed=0  hash=1cbd5e0b248fafb9447dae5d53aeb1b7  identical  | ============================ 337 passed in 53.17s =============================
+run 17/20  passed=337 failed=0  hash=1cbd5e0b248fafb9447dae5d53aeb1b7  identical  | ============================ 337 passed in 50.11s =============================
+run 18/20  passed=337 failed=0  hash=1cbd5e0b248fafb9447dae5d53aeb1b7  identical  | ============================ 337 passed in 49.44s =============================
+run 19/20  passed=337 failed=0  hash=1cbd5e0b248fafb9447dae5d53aeb1b7  identical  | ============================ 337 passed in 48.88s =============================
+run 20/20  passed=337 failed=0  hash=1cbd5e0b248fafb9447dae5d53aeb1b7  identical  | ============================ 337 passed in 50.01s =============================
+------------------------------------------------------------
+RESULT: all 20 runs passed and were byte-identical (hash 1cbd5e0b248fafb9447dae5d53aeb1b7)

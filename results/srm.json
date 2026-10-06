@@ -1,0 +1,169 @@
+{
+  "headline_demo": {
+    "config": {
+      "n_users": 200000,
+      "high_intent_share": 0.3,
+      "p_convert_high": 0.3,
+      "p_convert_low": 0.05,
+      "treatment_prob_high": 0.65,
+      "treatment_prob_low": 0.5,
+      "true_effect": 0.0
+    },
+    "n_control": 90995,
+    "n_treatment": 109005,
+    "rate_control": 0.1070828067476235,
+    "rate_treatment": 0.1401036649694968,
+    "naive_diff": 0.03302085822187331,
+    "naive_z": 22.22937358105413,
+    "naive_pvalue": 1.786093392291812e-109,
+    "naive_significant": true,
+    "srm_observed_ratio": 0.454975,
+    "srm_chi2": 1621.8005,
+    "srm_pvalue": 0.0,
+    "srm_detected": true,
+    "srm_summary": "SRM DETECTED: 90995 vs 109005 (observed 0.4550, expected 0.5000), chi2 = 1621.80, p = 0.000e+00",
+    "high_intent_share_control": 0.2316610802791362,
+    "high_intent_share_treatment": 0.35722214577312966,
+    "strata": {
+      "high_intent": {
+        "n_control": 21080,
+        "n_treatment": 38939,
+        "rate_control": 0.29644212523719166,
+        "rate_treatment": 0.3014458512031639,
+        "diff": 0.005003725965972261,
+        "pvalue": 0.2014929410793337
+      },
+      "low_intent": {
+        "n_control": 69915,
+        "n_treatment": 70066,
+        "rate_control": 0.04998927268826432,
+        "rate_treatment": 0.05043815830788114,
+        "diff": 0.0004488856196168192,
+        "pvalue": 0.7005957395866804
+      }
+    }
+  },
+  "calibration": [
+    {
+      "threshold": 0.05,
+      "false_alarm_rate": 0.05047,
+      "se": 0.0004895037236834874,
+      "ci_low": 0.04951919478376525,
+      "ci_high": 0.05143807339439645,
+      "gap_in_se": 0.9601561280540936
+    },
+    {
+      "threshold": 0.01,
+      "false_alarm_rate": 0.009825,
+      "se": 0.00022055010060074786,
+      "ci_low": 0.009402046137393705,
+      "ci_high": 0.010266783371716715,
+      "gap_in_se": -0.793470506353541
+    },
+    {
+      "threshold": 0.001,
+      "false_alarm_rate": 0.00109,
+      "se": 7.378387018854459e-05,
+      "ci_low": 0.000954653049250374,
+      "ci_high": 0.0012445120048431206,
+      "gap_in_se": 1.2197787913539548
+    }
+  ],
+  "detection_power": [
+    {
+      "true_control_share": 0.5,
+      "detection_rate": 0.00074,
+      "se": 0.00012161022983285576,
+      "n_users": 100000,
+      "threshold": 0.001
+    },
+    {
+      "true_control_share": 0.501,
+      "detection_rate": 0.00364,
+      "se": 0.00026932324073499484,
+      "n_users": 100000,
+      "threshold": 0.001
+    },
+    {
+      "true_control_share": 0.502,
+      "detection_rate": 0.02118,
+      "se": 0.0006439162616365578,
+      "n_users": 100000,
+      "threshold": 0.001
+    },
+    {
+      "true_control_share": 0.505,
+      "detection_rate": 0.44758,
+      "se": 0.002223745235408049,
+      "n_users": 100000,
+      "threshold": 0.001
+    },
+    {
+      "true_control_share": 0.51,
+      "detection_rate": 0.99884,
+      "se": 0.00015222709351492262,
+      "n_users": 100000,
+      "threshold": 0.001
+    },
+    {
+      "true_control_share": 0.52,
+      "detection_rate": 1.0,
+      "se": 0.0,
+      "n_users": 100000,
+      "threshold": 0.001
+    },
+    {
+      "true_control_share": 0.55,
+      "detection_rate": 1.0,
+      "se": 0.0,
+      "n_users": 100000,
+      "threshold": 0.001
+    }
+  ],
+  "rates": {
+    "blatant_bug__buggy": {
+      "false_positive_rate": 1.0,
+      "fpr_se": 0.0,
+      "srm_detection_rate": 1.0,
+      "srm_se": 0.0,
+      "mean_control_share": 0.45507833333333336,
+      "mean_measured_effect": 0.03183454538018553,
+      "n_reps": 300,
+      "n_users": 100000,
+      "treatment_prob_high": 0.65
+    },
+    "healthy_for_blatant_bug": {
+      "false_positive_rate": 0.05333333333333334,
+      "fpr_se": 0.012972906239401265,
+      "srm_detection_rate": 0.0,
+      "srm_se": 0.0,
+      "mean_control_share": 0.4999883666666667,
+      "mean_measured_effect": -6.064995854765119e-05,
+      "n_reps": 300,
+      "n_users": 100000,
+      "treatment_prob_high": 0.5
+    },
+    "subtle_bug__buggy": {
+      "false_positive_rate": 0.8633333333333333,
+      "fpr_se": 0.01983169927909095,
+      "srm_detection_rate": 0.9933333333333333,
+      "srm_se": 0.004698305447081342,
+      "mean_control_share": 0.49101729999999993,
+      "mean_measured_effect": 0.00634230437832883,
+      "n_reps": 300,
+      "n_users": 100000,
+      "treatment_prob_high": 0.53
+    },
+    "healthy_for_subtle_bug": {
+      "false_positive_rate": 0.06,
+      "fpr_se": 0.013711309200802086,
+      "srm_detection_rate": 0.0,
+      "srm_se": 0.0,
+      "mean_control_share": 0.4999993666666667,
+      "mean_measured_effect": -0.00011365360175778013,
+      "n_reps": 300,
+      "n_users": 100000,
+      "treatment_prob_high": 0.5
+    }
+  }
+}

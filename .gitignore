@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+
+# Transient stdout from the background repeat-run check. The log it writes,
+# results/repeat_runs.log, is kept deliberately as evidence.
+results/repeat_runs.stdout
+results/.*.json.tmp

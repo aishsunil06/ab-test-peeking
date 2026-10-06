@@ -1,0 +1,230 @@
+{
+  "design": {
+    "alpha": 0.05,
+    "n_reps": 40000,
+    "n_per_arm": 3841,
+    "p_control": 0.1
+  },
+  "complete_null": [
+    {
+      "n_metrics": 1,
+      "theoretical_fwer_uncorrected": 0.050000000000000044,
+      "uncorrected": {
+        "fwer": 0.053075,
+        "se": 0.0011209152998219803,
+        "ci_low": 0.05092064968012673,
+        "ci_high": 0.05531518427585502
+      },
+      "bonferroni": {
+        "fwer": 0.053075,
+        "se": 0.0011209152998219803,
+        "ci_low": 0.05092064968012673,
+        "ci_high": 0.05531518427585502
+      },
+      "benjamini_hochberg": {
+        "fwer": 0.053075,
+        "se": 0.0011209152998219803,
+        "ci_low": 0.05092064968012673,
+        "ci_high": 0.05531518427585502
+      }
+    },
+    {
+      "n_metrics": 2,
+      "theoretical_fwer_uncorrected": 0.09750000000000003,
+      "uncorrected": {
+        "fwer": 0.09975,
+        "se": 0.0014983318849640759,
+        "ci_low": 0.09685164786136072,
+        "ci_high": 0.10272522195098296
+      },
+      "bonferroni": {
+        "fwer": 0.051425,
+        "se": 0.001104315052136391,
+        "ci_low": 0.04930333300368416,
+        "ci_high": 0.0536328178422173
+      },
+      "benjamini_hochberg": {
+        "fwer": 0.052125,
+        "se": 0.001111395343419703,
+        "ci_low": 0.04998939339301888,
+        "ci_high": 0.05434662301473483
+      }
+    },
+    {
+      "n_metrics": 3,
+      "theoretical_fwer_uncorrected": 0.1426250000000001,
+      "uncorrected": {
+        "fwer": 0.142,
+        "se": 0.0017452506983238825,
+        "ci_low": 0.13861374072857996,
+        "ci_high": 0.14545501478127398
+      },
+      "bonferroni": {
+        "fwer": 0.04925,
+        "se": 0.0010819477517421995,
+        "ci_low": 0.047172365750056185,
+        "ci_high": 0.05141420281437583
+      },
+      "benjamini_hochberg": {
+        "fwer": 0.050025,
+        "se": 0.0010899827908618558,
+        "ci_low": 0.04793154845972089,
+        "ci_high": 0.052204871262476096
+      }
+    },
+    {
+      "n_metrics": 5,
+      "theoretical_fwer_uncorrected": 0.22621906250000023,
+      "uncorrected": {
+        "fwer": 0.2253,
+        "se": 0.0020888986930916492,
+        "ci_low": 0.22123232407775664,
+        "ci_high": 0.22942043329251396
+      },
+      "bonferroni": {
+        "fwer": 0.04935,
+        "se": 0.0010829886599129281,
+        "ci_low": 0.04727031672300031,
+        "ci_high": 0.05151623263598202
+      },
+      "benjamini_hochberg": {
+        "fwer": 0.05045,
+        "se": 0.0010943582308823743,
+        "ci_low": 0.048347934923393454,
+        "ci_high": 0.052638403175642404
+      }
+    },
+    {
+      "n_metrics": 10,
+      "theoretical_fwer_uncorrected": 0.4012630607616213,
+      "uncorrected": {
+        "fwer": 0.40025,
+        "se": 0.0024497445657659903,
+        "ci_low": 0.39545838858136395,
+        "ci_high": 0.40506076885469167
+      },
+      "bonferroni": {
+        "fwer": 0.049175,
+        "se": 0.0010811662612082381,
+        "ci_low": 0.04709890410553536,
+        "ci_high": 0.05133767886298391
+      },
+      "benjamini_hochberg": {
+        "fwer": 0.049975,
+        "se": 0.0010894666054427735,
+        "ci_low": 0.04788256461319853,
+        "ci_high": 0.05215386471172329
+      }
+    },
+    {
+      "n_metrics": 20,
+      "theoretical_fwer_uncorrected": 0.6415140775914581,
+      "uncorrected": {
+        "fwer": 0.639625,
+        "se": 0.002400546080452321,
+        "ci_low": 0.6349068151382714,
+        "ci_high": 0.6443163692526132
+      },
+      "bonferroni": {
+        "fwer": 0.047575,
+        "se": 0.0010643263054040336,
+        "ci_low": 0.04553205168264255,
+        "ci_high": 0.0497048385730716
+      },
+      "benjamini_hochberg": {
+        "fwer": 0.0488,
+        "se": 0.001077248346482834,
+        "ci_low": 0.04673161637236909,
+        "ci_high": 0.05095503861658648
+      }
+    }
+  ],
+  "complete_null_worst_gap_in_se": 2.743293806845453,
+  "mixed": {
+    "n_metrics": 10,
+    "n_true_effects": 3,
+    "effect_size": 0.02,
+    "methods": {
+      "uncorrected": {
+        "fdr": 0.10161696428571429,
+        "fdr_se": 0.0008314337453467747,
+        "fwer": 0.3028,
+        "fwer_se": 0.002297347165754449,
+        "true_effect_detection_rate": 0.8023583333333333,
+        "mean_rejections": 2.759025
+      },
+      "bonferroni": {
+        "fdr": 0.016514583333333333,
+        "fdr_se": 0.00047986087895377974,
+        "fwer": 0.034975,
+        "fwer_se": 0.0009185824592136516,
+        "true_effect_detection_rate": 0.500475,
+        "mean_rejections": 1.53685
+      },
+      "benjamini_hochberg": {
+        "fdr": 0.03592053571428571,
+        "fdr_se": 0.0005757578372784678,
+        "fwer": 0.1019,
+        "fwer_se": 0.001512583799331462,
+        "true_effect_detection_rate": 0.6065833333333334,
+        "mean_rejections": 1.93175
+      }
+    }
+  },
+  "variants": [
+    {
+      "n_variants": 1,
+      "n_arms": 2,
+      "uncorrected_fwer": 0.05025,
+      "se": 0.0010923018985152411,
+      "bonferroni_fwer": 0.05025,
+      "bonferroni_se": 0.0010923018985152411,
+      "theoretical": 0.050000000000000044
+    },
+    {
+      "n_variants": 2,
+      "n_arms": 3,
+      "uncorrected_fwer": 0.09745,
+      "se": 0.0014828477458930164,
+      "bonferroni_fwer": 0.05095,
+      "bonferroni_se": 0.0010994782569473576,
+      "theoretical": 0.09750000000000003
+    },
+    {
+      "n_variants": 3,
+      "n_arms": 4,
+      "uncorrected_fwer": 0.141525,
+      "se": 0.0017428114813068567,
+      "bonferroni_fwer": 0.04825,
+      "bonferroni_se": 0.0010714702224047107,
+      "theoretical": 0.1426250000000001
+    },
+    {
+      "n_variants": 4,
+      "n_arms": 5,
+      "uncorrected_fwer": 0.1837,
+      "se": 0.0019361967229597308,
+      "bonferroni_fwer": 0.0487,
+      "bonferroni_se": 0.0010762006086227605,
+      "theoretical": 0.18549375000000012
+    },
+    {
+      "n_variants": 5,
+      "n_arms": 6,
+      "uncorrected_fwer": 0.2258,
+      "se": 0.002090540360768,
+      "bonferroni_fwer": 0.047575,
+      "bonferroni_se": 0.0010643263054040336,
+      "theoretical": 0.22621906250000023
+    },
+    {
+      "n_variants": 9,
+      "n_arms": 10,
+      "uncorrected_fwer": 0.365775,
+      "se": 0.002408234048919457,
+      "bonferroni_fwer": 0.04925,
+      "bonferroni_se": 0.0010819477517421995,
+      "theoretical": 0.3697505902753909
+    }
+  ]
+}

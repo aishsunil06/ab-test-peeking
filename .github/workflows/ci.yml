@@ -1,0 +1,84 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m pytest
+
+  reproduce:
+    # Regenerates every simulation and checks the committed numbers still
+    # hold. The comparison is statistical, not byte-for-byte: the runs are
+    # seeded and deterministic on one machine, but NumPy and SciPy builds
+    # differ in their last floating-point digits, which a rate accumulated
+    # over 40,000 replications turns into a fourth-decimal difference. The
+    # tolerance is three Monte Carlo standard errors — the same rule the
+    # test suite uses to decide whether a simulated rate matches theory.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+
+      - name: Regenerate every study
+        run: |
+          python scripts/run_peeking.py
+          python scripts/run_sequential.py
+          python scripts/run_power.py
+          python scripts/run_srm.py
+          python scripts/run_multiple.py
+
+      - name: Results must still hold within Monte Carlo error
+        run: python scripts/check_reproducible.py
+
+      - name: Figures must still build
+        run: python scripts/make_figures.py
+
+  determinism:
+    # Within one environment the simulations must be exactly repeatable.
+    # Seeds are already threaded through every entry point; this is what
+    # stops an unseeded RNG being introduced later without anyone noticing.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: The same run twice must be byte-identical
+        run: |
+          python scripts/run_srm.py
+          cp results/srm.json /tmp/srm-first.json
+          python scripts/run_power.py
+          cp results/power.json /tmp/power-first.json
+
+          python scripts/run_srm.py
+          python scripts/run_power.py
+
+          failed=0
+          for f in srm power; do
+            if cmp -s "/tmp/$f-first.json" "results/$f.json"; then
+              echo "$f: identical across runs"
+            else
+              echo "::error::$f.json differs between two runs in the same environment"
+              diff <(python -m json.tool "/tmp/$f-first.json") \
+                   <(python -m json.tool "results/$f.json") | head -20
+              failed=1
+            fi
+          done
+          exit $failed
